@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "DeepObjectLog"
+license: Apache-2.0
+repository-code: "https://github.com/StefanoColamonaco/Neurosymbolic-OCL"
+authors:
+  - family-names: Colamonaco
+    given-names: Stefano
+    affiliation: KU Leuven
+    email: stefano.colamonaco@kuleuven.be
+  - family-names: Debot
+    given-names: David
+    affiliation: KU Leuven
+  - family-names: Marra
+    given-names: Giuseppe
+    affiliation: KU Leuven
+preferred-citation:
+  type: article
+  title: "Neurosymbolic Object-Centric Learning with Distant Supervision"
+  journal: "arXiv preprint arXiv:2506.16129"
+  year: 2025
+  doi: "10.48550/arXiv.2506.16129"
+  url: "https://arxiv.org/abs/2506.16129"
+  authors:
+    - family-names: Colamonaco
+      given-names: Stefano
+      affiliation: KU Leuven
+    - family-names: Debot
+      given-names: David
+      affiliation: KU Leuven
+    - family-names: Marra
+      given-names: Giuseppe
+      affiliation: KU Leuven

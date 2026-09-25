@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools >= 61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepobjectlog"
+version = "1.0.0"
+description = "DeepObjectLog: neurosymbolic object-centric learning with distant supervision (NeurIPS 2026)."
+readme = "README.md"
+requires-python = ">= 3.12"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Stefano Colamonaco", email = "stefano.colamonaco@kuleuven.be" },
+    { name = "David Debot" },
+    { name = "Giuseppe Marra" },
+]
+dependencies = [
+    "pydeeplog == 4.0.2",
+    "mv-sdd >= 0.1.0b2",
+    "torch >= 2.4, < 3",
+    "torchvision",
+    "numpy",
+    "pillow",
+]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2506.16129"
+Repository = "https://github.com/StefanoColamonaco/Neurosymbolic-OCL"
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+include = ["deepobjectlog*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "D1", "B", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+force-single-line = true
+lines-after-imports = 2
+known-first-party = ["deepobjectlog", "data", "experiments"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["D1"]

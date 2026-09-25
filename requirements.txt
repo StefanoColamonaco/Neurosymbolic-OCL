@@ -1,0 +1,6 @@
+pydeeplog==4.0.2
+mv-sdd>=0.1.0b2
+torch>=2.4,<3
+torchvision
+numpy
+pillow
